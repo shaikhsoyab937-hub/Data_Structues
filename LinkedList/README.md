@@ -1,1 +1,1 @@
-Linklist
+Linkedlist
